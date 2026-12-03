@@ -16,7 +16,7 @@ public class MessageIcons
     public string? Emoji { get; set; }
 
     [JsonPropertyName("image_64")]
-    public string? Image { get; set; }
+    public string? Image64 { get; set; }
 
 }
 

@@ -13,13 +13,13 @@ namespace SdkFabric.Slack;
 public class BotProfileIcons
 {
     [JsonPropertyName("image_36")]
-    public string? Image { get; set; }
+    public string? Image36 { get; set; }
 
     [JsonPropertyName("image_48")]
-    public string? Image { get; set; }
+    public string? Image48 { get; set; }
 
     [JsonPropertyName("image_72")]
-    public string? Image { get; set; }
+    public string? Image72 { get; set; }
 
 }
 
